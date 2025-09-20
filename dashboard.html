@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Insights Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>AI Insights Dashboard</header>
+
+<div class="container">
+    <div>
+        <div class="cards">
+            <div class="card"><strong>Total Sales</strong><br>R3,500</div>
+            <div class="card"><strong>Total Customers</strong><br>25</div>
+            <div class="card"><strong>Retention Score</strong><br>72%</div>
+            <div class="card"><strong>Top Product</strong><br>Coffee Bundle</div>
+        </div>
+
+        <div class="chart">
+            <strong>Sales by Day</strong>
+            <canvas id="salesChart" height="150"></canvas>
+        </div>
+
+        <div class="insights">
+            <strong>Customer Insights</strong>
+            <table>
+                <tr><th>Segment</th><th># Customers</th><th>Action</th></tr>
+                <tr><td>New</td><td>10</td><td>Welcome Email</td></tr>
+                <tr><td>Repeat</td><td>15</td><td>Loyalty Offer</td></tr>
+                <tr><td>At Risk</td><td>5</td><td>Special Discount</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="side-panel">
+        <div class="panel">
+            <h3>AI Recommendations</h3>
+            <p>Churn risk high this week. Offer 10% discount</p>
+            <button class="btn btn-primary" onclick="applyAction('AI Recommendation')">Apply</button>
+            <button class="btn btn-secondary" onclick="ignoreAction('AI Recommendation')">Ignore</button>
+            <div id="aiMessage" class="notification"></div>
+        </div>
+        <div class="panel">
+            <h3>Marketing Suggestions</h3>
+            <p>Buy 2 Coffee → Get 1 Free on Monday</p>
+            <button class="btn btn-primary" onclick="applyAction('Marketing Suggestion')">Apply</button>
+            <button class="btn btn-secondary" onclick="ignoreAction('Marketing Suggestion')">Ignore</button>
+            <div id="marketingMessage" class="notification"></div>
+        </div>
+    </div>
+</div>
+
+<div class="sidebar">
+    <button title="Insights" onclick="window.location.href='dashboard.html'">i</button>
+    <button title="Help" onclick="window.location.href='help.html'">?</button>
+    <button title="Chat" onclick="window.location.href='chat.html'">&#128172;</button>
+    <button title="Settings" onclick="window.location.href='settings.html'">&#9881;</button>
+</div>
+</body>
+</html>
