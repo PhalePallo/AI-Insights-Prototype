@@ -19,7 +19,7 @@ Real-time notification feedback for actions.
 
 2. Chat Support
 
-Fully functional chat interface.
+Functional chat interface.
 
 User messages are sent by typing in the input or pressing Enter.
 
